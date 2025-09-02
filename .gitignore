@@ -49,7 +49,7 @@ build/Release
 node_modules/
 .wwebjs_auth/
 wwebjs_auth/
-.wwebjs*
+.wwebjs_cache/
 WWebJS/
 jspm_packages/
 
