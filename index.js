@@ -60,7 +60,7 @@ client.on('message_create', async (message) => {
         if (response.includes("status")) {
             // message.reply("Message sent successfully");
         } else {
-            message.reply(response);
+            message.reply(response.slice(3).trim());
         }
         // return response;
     } catch (error) {
