@@ -4,9 +4,16 @@ const qrcode = require('qrcode-terminal');
 var request = require("request-promise");
 
 // Create a new client instance
+// const client = new Client({
+//     authStrategy: new LocalAuth()
+// });
+
 const client = new Client({
-    authStrategy: new LocalAuth()
+    puppeteer: { headless: true },
+    args: ['--no-sandbox', '--disable-setuid-sandbox'],
+    authStrategy: new LocalAuth({}),
 });
+
 
 // When the client is ready, run this code (only once)
 client.once('ready', () => {
